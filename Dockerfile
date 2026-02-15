@@ -1,4 +1,4 @@
-FROM php:8.1-fpm
+FROM php:8.5.3-fpm
 
 # Arguments defined in docker.yml
 ARG user
